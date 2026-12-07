@@ -1,7 +1,7 @@
 {
   "engine": {
     "repo": "TurboNZL/turboengine",
-    "ref": "b87d5e1"
+    "ref": "be2c5c6"
   },
   "modules": [
     "release-pipeline",
@@ -35,9 +35,8 @@
   "buildWorkflow": "build.yml",
   "syncCheck": "pnpm install --frozen-lockfile --ignore-scripts && pnpm typecheck && pnpm test",
   "syncIgnore": [
-    "device-share/*",
     "logos/scripts/logo/emblems/*",
     "prebuilt-release/*",
-    "recent-projects/*"
+    "prebuilt-release/.github/workflows/*"
   ]
 }
