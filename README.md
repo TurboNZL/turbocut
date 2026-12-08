@@ -64,4 +64,4 @@ Built on [TurboNZL/turboengine](https://github.com/TurboNZL/turboengine) (`.turb
 
 ## License
 
-MIT, see `LICENSE`.
+PolyForm Noncommercial 1.0.0, see `LICENSE`. Free to use, change and share for any noncommercial purpose; selling it needs a separate licence from the owner. Releases before 2026-12-07 stay MIT.

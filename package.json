@@ -3,7 +3,7 @@
   "version": "2026.10.1",
   "description": "TurboCut: a lightweight, cross-platform multi-track video editor with built-in auto captions.",
   "private": true,
-  "license": "MIT",
+  "license": "PolyForm-Noncommercial-1.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
